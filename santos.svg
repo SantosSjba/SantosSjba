@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title">
+  <title id="title">Santos Bernui — Full Stack Developer</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#081225"/>
+      <stop offset="1" stop-color="#182654"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#80f6e0"/>
+      <stop offset=".55" stop-color="#60baff"/>
+      <stop offset="1" stop-color="#bc93ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="292" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.55">
+    <path d="M562 292 C820 242 721 -135 930 103 S1150 100 1200 25"/>
+    <path d="M568 292 C823 235 729 -128 935 108 S1153 106 1200 31"/>
+    <path d="M574 292 C826 228 737 -121 940 113 S1156 112 1200 37"/>
+    <path d="M580 292 C829 221 745 -114 945 118 S1159 118 1200 43"/>
+    <path d="M586 292 C832 214 753 -107 950 123 S1162 124 1200 49"/>
+    <path d="M592 292 C835 207 761 -100 955 128 S1165 130 1200 55"/>
+    <path d="M598 292 C838 200 769 -93 960 133 S1168 136 1200 61"/>
+    <path d="M604 292 C841 193 777 -86 965 138 S1171 142 1200 67"/>
+    <path d="M610 292 C844 186 785 -79 970 143 S1174 148 1200 73"/>
+    <path d="M616 292 C847 179 793 -72 975 148 S1177 154 1200 79"/>
+    <path d="M622 292 C850 172 801 -65 980 153 S1180 160 1200 85"/>
+    <path d="M628 292 C853 165 809 -58 985 158 S1183 166 1200 91"/>
+    <path d="M634 292 C856 158 817 -51 990 163 S1186 172 1200 97"/>
+    <path d="M640 292 C859 151 825 -44 995 168 S1189 178 1200 103"/>
+    <path d="M646 292 C862 144 833 -37 1000 173 S1192 184 1200 109"/>
+    <path d="M652 292 C865 137 841 -30 1005 178 S1195 190 1200 115"/>
+    <path d="M658 292 C868 130 849 -23 1010 183 S1198 196 1200 121"/>
+    <path d="M664 292 C871 123 857 -16 1015 188 S1201 202 1200 127"/>
+    <path d="M670 292 C874 116 865 -9 1020 193 S1204 208 1200 133"/>
+    <path d="M676 292 C877 109 873 -2 1025 198 S1207 214 1200 139"/>
+    <path d="M682 292 C880 102 881 5 1030 203 S1210 220 1200 145"/>
+    <path d="M688 292 C883 95 889 12 1035 208 S1213 226 1200 151"/>
+    <path d="M694 292 C886 88 897 19 1040 213 S1216 232 1200 157"/>
+    <path d="M700 292 C889 81 905 26 1045 218 S1219 238 1200 163"/>
+    <path d="M706 292 C892 74 913 33 1050 223 S1222 244 1200 169"/>
+    <path d="M712 292 C895 67 921 40 1055 228 S1225 250 1200 175"/>
+    <path d="M718 292 C898 60 929 47 1060 233 S1228 256 1200 181"/>
+    <path d="M724 292 C901 53 937 54 1065 238 S1231 262 1200 187"/>
+    <path d="M730 292 C904 46 945 61 1070 243 S1234 268 1200 193"/>
+    <path d="M736 292 C907 39 953 68 1075 248 S1237 274 1200 199"/>
+    <path d="M742 292 C910 32 961 75 1080 253 S1240 280 1200 205"/>
+    <path d="M748 292 C913 25 969 82 1085 258 S1243 286 1200 211"/>
+  </g>
+  <path d="M76 63h66" stroke="#80f6e0" stroke-width="6"/>
+  <text x="70" y="162" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" fill="#f5f9ff">Santos Bernui</text>
+  <text x="75" y="220" font-family="Consolas, monospace" font-size="32" fill="#94e7fa">Full Stack Developer</text>
+</svg>
