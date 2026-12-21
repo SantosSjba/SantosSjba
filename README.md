@@ -24,7 +24,7 @@ Reúne el punto de venta, el inventario, las recetas y la facturación electrón
 
 Conecta un asistente de IA con Autodesk Civil 3D. Un servidor MCP en TypeScript recibe el código C# que genera el asistente y lo envía a un complemento que lo ejecuta dentro de Civil 3D mediante Roslyn.
 
-[Ver el servidor y el complemento](https://github.com/SantosSjba/mcp-to-c3d)
+**Código privado** · C# · TypeScript · Roslyn
 
 ### Markap · Gestión inmobiliaria
 
